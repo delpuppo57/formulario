@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+    <link rel="stylesheet" href="css/form.css">
+</head>
+<body>
+    
+    <form method="get" action="gravadados.php">
+
+        <h1>Login</h1>
+        <label for="txtemail">Email:</label>
+        <input type="email" name="email" id="txtemail"><br><br>
+        <label for="txtsenha">Senha:</label>
+        <input type="password" name="senha" id="txtsenha"><br><br>
+        <br>
+
+        <!-- Radium buttom  -->
+         <input type="radio" name="language1" id="html" value="html">
+         <label for="html">HTML</label>
+         <input type="radio" name="language2" id="css" value="css">
+         <label for="css">CSS</label>
+         <input type="radio" name="language3" id="javascript" value="javascript">
+         <label for="javascript">JavaScript</label><br><br>
+
+         <br><br>
+         <!-- checkbox -->
+            <input type="checkbox" name="vehicle1" id="carro" value="Carro">
+            <label for="veiculo1">Eu tenho uma bike</label>
+            <input type="checkbox" name="vehicle2" id="moto" value="Moto">
+            <label for="veiculo2">Eu tenho uma moto</label>
+            <input type="checkbox" name="vehicle3" id="caminhao" value="Caminhão">
+            <label for="veiculo3">Eu tenho um caminhão</label> <br><br>
+            <input type="submit" value="Salvar">
+
+        <!-- dropdownlist -->
+        <datalist>
+            <option value="edge">
+            <option value="firefox">
+            <option value="chrome"> 
+            <option value="safari">
+
+        </datalist>
+        
+        <label for="carros">Escolha seu vrum vrum</label>
+        <select name="carros" id="carros"></select>
+            <option value="corolla">corolla</option>
+            <option value="meriva">meriva</option>
+            <option value="hilux">hilux</option>
+
+    </form>
+</body>
+</html>
